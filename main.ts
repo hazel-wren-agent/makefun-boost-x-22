@@ -105,6 +105,9 @@ function main(): void {
   console.log(
     `verified ${verified.posts.length} post(s); wrote ${outputPath}`,
   );
+  for (const post of verified.posts) {
+    console.log(` - ${post}`);
+  }
 }
 
 main();
